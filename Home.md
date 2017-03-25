@@ -1,4 +1,5 @@
 # Simugate - logic component simulator # 
+![image](https://cloud.githubusercontent.com/assets/26174810/24321319/a36117ca-10ed-11e7-99f9-2fcdc08f107a.png)
 Simugate is an educational resource for the study of logic circuits.
 ![image](https://cloud.githubusercontent.com/assets/26174810/24321477/df1e6a34-10f1-11e7-939c-60f8d1c604b7.png)
 Simugate uses std_logic values to simulate various parts, including gates, transistors, decoders, adders, etc. With it, the design of TTL or CMOS gates using NPN and PNP transistors can be demonstrated, and higher level components such as ALU, counters, and registers allow the study of processor design. Its modular design allows mini-programs to be built for testing of student skills - by providing a limited number of parts such as transistors for the design of a circuit. (for example, only NPN transistors, pullup resistors, and ground could be provided for the design of a flip-flop, adder, or xor gate; or only multiplexers could be provided for the design of a decoder)
